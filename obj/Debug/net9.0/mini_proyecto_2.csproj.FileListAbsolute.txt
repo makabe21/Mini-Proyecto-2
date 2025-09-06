@@ -1,0 +1,14 @@
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\bin\Debug\net9.0\mini_proyecto_2.exe
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\bin\Debug\net9.0\mini_proyecto_2.deps.json
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\bin\Debug\net9.0\mini_proyecto_2.runtimeconfig.json
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\bin\Debug\net9.0\mini_proyecto_2.dll
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\bin\Debug\net9.0\mini_proyecto_2.pdb
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.AssemblyInfoInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.AssemblyInfo.cs
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.csproj.CoreCompileInputs.cache
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.dll
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\refint\mini_proyecto_2.dll
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.pdb
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\mini_proyecto_2.genruntimeconfig.cache
+C:\Users\makab\Documents\PROYECTOS C#\mini_proyecto_2\obj\Debug\net9.0\ref\mini_proyecto_2.dll
